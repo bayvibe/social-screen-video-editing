@@ -1,0 +1,4 @@
+interface:
+  display_name: "社媒口播与录屏剪辑"
+  short_description: "把真人口播、录屏和补拍剪成社媒成片，含左下角抠像与字幕"
+  default_prompt: "用 $social-screen-video-editing 把这些口播和录屏剪成一支可发布的社媒视频。"
